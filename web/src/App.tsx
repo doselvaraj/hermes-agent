@@ -636,6 +636,7 @@ function SidebarNavLink({ closeMobile, item, t }: SidebarNavLinkProps) {
     <li>
       <NavLink
         to={path}
+        target="_self"
         end={path === "/sessions"}
         onClick={closeMobile}
         className={({ isActive }) =>

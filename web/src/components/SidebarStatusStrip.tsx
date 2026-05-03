@@ -23,6 +23,7 @@ export function SidebarStatusStrip() {
   return (
     <Link
       to="/sessions"
+      target="_self"
       title={t.app.statusOverview}
       className={cn(
         "block text-left",
